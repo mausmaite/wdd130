@@ -1,0 +1,159 @@
+* {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8e3d5;
+    color: rgb(46, 32, 16);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1.5rem 1rem;
+}
+
+header {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0 0 1rem 0;
+    font-size: 1.5em;
+    font-weight: 700;
+    color: rgb(46, 32, 16);
+    text-align: center;
+}
+
+main {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+form {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border: 1px solid rgba(46, 32, 16, 0.2);
+    border-radius: 0.5rem;
+    background-color: #dcd6c7;
+    display: grid;
+    gap: 1rem;
+}
+
+fieldset {
+    display: grid;
+    gap: 0.5rem;
+    border: 1px solid rgba(46, 32, 16, 0.25);
+    border-radius: 0.25rem;
+    padding: 1rem 1.5rem 1.25rem;
+}
+
+legend {
+    padding: 0 0.5rem;
+    color: rgb(46, 32, 16);
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.item-formulario {
+    display: grid;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.coluna1 {
+    grid-template-columns: 3fr 1fr;
+    margin: 0.35rem 0;
+}
+
+.coluna2 {
+    grid-template-columns: 1fr 2fr;
+    margin: 0.35rem 0;
+}
+
+label, input, button, select, textarea {
+    font-family: 'Montserrat', sans-serif;
+}
+
+label {
+    text-align: right;
+    padding-right: 0.75rem;
+    color: rgb(46, 32, 16);
+    font-weight: 500;
+}
+
+.item-formulario:not(.coluna1):not(.coluna2) label {
+    text-align: center;
+    padding-right: 0;
+    margin-top: 0.35rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    padding: 0.55rem 0.65rem;
+    font-size: 1rem;
+    color: rgb(46, 32, 16);
+    background-color: #f7f4ec;
+    border: 1px solid rgba(46, 32, 16, 0.35);
+    border-radius: 0.25rem;
+    width: 100%;
+}
+
+select {
+    width: auto;
+    min-width: 150px;
+    justify-self: start;
+}
+
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    accent-color: rgb(46, 32, 16);
+    justify-self: start;
+    cursor: pointer;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.item-botao {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    background-color: rgb(46, 32, 16);
+    color: #f7f4ec;
+    border: none;
+    border-radius: 0.4rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+button:hover {
+    background-color: rgb(198, 137, 72);
+    color: rgb(46, 32, 16);
+}
+
+footer {
+    margin-top: 1.25rem;
+    width: 100%;
+    max-width: 720px;
+    padding-top: 0.75rem;
+    text-align: center;
+    font-size: 0.85em;
+    color: rgb(92, 68, 40);
+    border-top: 1px solid rgba(46, 32, 16, 0.2);
+}

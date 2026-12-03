@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WDD 130 | Formulário HTML - Atividade de Pesquisa do Usuário</title>
+    <link rel="stylesheet" href="estilos/formulario-pesquisa.css">
+</head>
+
+<body>
+    <header>
+        <h1>WDD 130 | Formulário HTML - Pesquisa do Usuário</h1>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Informações de Contato</legend>
+
+                <div class="item-formulario coluna2">
+                    <label for="nome-completo">Nome Completo:</label>
+                    <input type="text" id="nome-completo" name="nome-completo" required>
+                </div>
+
+                <div class="item-formulario coluna2">
+                    <label for="email-do-usuario">E-mail:</label>
+                    <input type="email" id="email-do-usuario" name="email-do-usuario" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Perguntas</legend>
+
+                <div class="item-formulario coluna1">
+                    <label for="navegador">Qual é o seu navegador preferido?</label>
+                    <select name="navegador" id="navegador">
+                        <option value="chrome">Google Chrome</option>
+                        <option value="firefox">Mozilla Firefox</option>
+                        <option value="edge">Microsoft Edge</option>
+                    </select>
+                </div>
+
+                <div class="item-formulario coluna1">
+                    <label for="pet">Você tem um bichinho de estimação?</label>
+                    <input type="checkbox" name="pet" id="pet">
+                </div>
+
+                <div class="item-formulario">
+                    <label for="feedback">Em quais lugares você já morou?</label>
+                    <textarea name="feedback" id="feedback" rows="4" placeholder="Florianópolis, São Paulo, Rio de Janeiro..."></textarea>
+                </div>
+            </fieldset>
+
+            <div class="item-botao">
+                <button type="submit">Enviar Pesquisa</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2026  |  Formulário HTML - Atividade de Pesquisa de Usuário  |  Maitê Maus</p>
+    </footer>
+</body>
+
+</html>
