@@ -36,7 +36,7 @@
 
        <section class="contato-container">
             <div class="mapa">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13900.455637726978!2d-50.77359185671695!3d-29.42546699724661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9519244000fb14e5%3A0xd1350e3d21d56df8!2sRaft%20Adventure%20Park!5e0!3m2!1spt-BR!2sbr!4v1796394601851!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13900.455637726978!2d-50.77359185671695!3d-29.42546699724661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9519244000fb14e5%3A0xd1350e3d21d56df8!2sRaft%20Adventure%20Park!5e0!3m2!1spt-BR!2sbr!4v1796394601851!5m2!1spt-BR!2sbr" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
 
             <div class="formulario">
@@ -51,34 +51,38 @@
                         <input type="email" id="email" name="email" placeholder="Digite aqui" required>
                     </div>
 
-                    <fieldset class="grupo-proposito">
-                        <legend>Propósito da Mensagem</legend>
+                    <div class="campo-linha campo-linha-topo">
+                        <span class="rotulo-campo">Propósito da<br>Mensagem</span>
 
-                        <div class="opcoes-proposito">
-                            <label>
-                                <input type="radio" name="proposito" value="duvida-geral">
-                                Dúvida Geral
-                            </label>
+                        <fieldset class="grupo-proposito">
+                            <legend class="sr-only">Propósito da Mensagem</legend>
 
-                            <label>
-                                <input type="radio" name="proposito" value="pergunta-reserva">
-                                Pergunta sobre Reserva
-                            </label>
+                            <div class="opcoes-proposito">
+                                <label for="duvida-geral">
+                                    <input type="radio" id="duvida-geral" name="proposito" value="duvida-geral">
+                                    Dúvida Geral
+                                </label>
 
-                            <label>
-                                <input type="radio" name="proposito" value="sugestao">
-                                Sugestão
-                            </label>
-                        </div>
-                    </fieldset>
+                                <label for="pergunta-reserva">
+                                    <input type="radio" id="pergunta-reserva" name="proposito" value="pergunta-reserva">
+                                    Pergunta sobre Reserva
+                                </label>
+
+                                <label for="sugestao">
+                                    <input type="radio" id="sugestao" name="proposito" value="sugestao">
+                                    Sugestão
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
 
                     <div class="campo-bloco">
                         <label for="mensagem">Mensagem</label>
                         <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite aqui" required></textarea>
                     </div>
 
-                    <label class="campo-checkbox">
-                        <input type="checkbox" name="newsletter" value="sim">
+                    <label for="newsletter" class="campo-checkbox">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="sim">
                         Por favor, me inscreva na newsletter mensal.
                     </label>
 
