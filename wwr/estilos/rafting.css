@@ -212,11 +212,17 @@ footer {
     padding: 1rem;
     margin-top: 1.5rem;
     border-top: 1px solid var(--cor-primaria);
+    background-color: var(--cor-primaria);
+    border-radius: 4px;
+    
 }
 
 footer p {
     margin: 0;
     padding: 0;
+    color: var(--cor-secundaria);
+    font-family: "Roboto", sans-serif;
+    font-size: 1.1rem;
 }
 
 .redes-sociais {
@@ -236,3 +242,222 @@ footer p {
     height: 28px;
     display: block;
 }
+
+/* Página Fale Conosco */
+
+.infos {
+    text-align: center;
+    margin: 10px;
+}
+
+.infos h1 {
+    padding: 10px;
+}
+
+.infos p{
+    margin: 5px auto;
+    padding: 0px;
+}
+
+.contato-container,
+.contato-container * {
+    box-sizing: border-box;
+}
+
+.contato-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    max-width: 960px;
+    margin: 0 auto;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    align-items: start;
+    font-family: "Roboto", sans-serif;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 420px;
+    display: block;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.1rem;
+}
+
+
+.campo-linha {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.campo-linha input[type="text"],
+.campo-linha input[type="email"] {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 15px;
+    border: 1.5px solid #555;
+    border-radius: 4px;
+}
+
+.campo-linha label,
+.grupo-proposito legend {
+    text-align: left;
+}
+
+.grupo-proposito {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    align-items: start;
+    gap: 12px;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.grupo-proposito legend {
+    float: left;
+    padding: 0;
+    line-height: 1.25;
+}
+
+.opcoes-proposito {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.opcoes-proposito label,
+.campo-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.opcoes-proposito input[type="radio"],
+.campo-checkbox input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    margin: 0;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.campo-bloco {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+}
+
+.campo-bloco textarea {
+    width: 100%;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 15px;
+    border: 1.5px solid #555;
+    border-radius: 4px;
+    resize: vertical;
+    align-items: flex-start;
+}
+
+.campo-linha label,
+.grupo-proposito legend {
+    text-align: left;
+}
+
+.campo-bloco label {
+    text-align: left;
+}
+
+.formulario button[type="submit"] {
+    width: 100%;
+    padding: 10px 16px;
+    font-weight: bold;
+    background-color: #0d233a;
+    color: #ffffff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.formulario button[type="submit"]:hover {
+    background-color: #ff8c00;
+}
+
+@media (max-width: 768px) {
+    .contato-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.equipe-container {
+    max-width: 960px;
+    margin: 24px auto 0;
+    padding: 20px 28px 28px;
+    background-color: #1a365d;
+    border: 1.5px solid #1a365d;
+    border-radius: 4px;
+    font-family: Roboto, sans-serif;
+    color: #111;
+}
+
+.equipe-container h2 {
+    margin: 20px 0 22px;
+    text-align: center;
+    font-size: 1.7rem;
+    font-weight: 600;
+}
+
+.equipe-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.membro-equipe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+.membro-equipe img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;
+}
+
+.membro-equipe h3 {
+    margin-top: 12px;
+    font-size: 1.25rem;
+    padding: 0 8px;
+    color: var(--cor-secundaria);
+}
+
+.membro-equipe p {
+    margin-top: 5px;
+    font-size: 1rem;
+    padding: 0 8px;
+    color: var(--cor-secundaria);
+    font-family: "Roboto", sans-serif;
+}
+
+@media (max-width: 768px) {
+    .equipe-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
