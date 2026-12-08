@@ -409,8 +409,9 @@ h2 {
     border-radius: 4px;
 }
 
-.hero article h3 {
-    margin-top: 25px;
+.hero article h2 {
+    font-size: 1.15rem;
+    margin-top: 20px;
 }
 
 /* Bloco história */
@@ -562,15 +563,14 @@ h2 {
 
 /* Descrição dos passeios*/
 
-.chamada-passeios h3 {
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 0;
-    line-height: 1.55;
+.chamada-passeios h1 {
     text-align: center;
     margin-bottom: 1.5rem;
-
+    color: var(--cor-secundaria);
+    font-size: 1.8rem;
 }
+
+
 
 .descricao-lista {
     display: grid;
@@ -608,14 +608,14 @@ h2 {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
 }
 
-.texto-descricao h3 {
+.texto-descricao h2 {
     font-family: var(--fonte-titulo);
     font-size: 2rem;
     color: var(--cor-primaria);
     margin-bottom: 0;
 }
 
-.texto-descricao h4 {
+.texto-descricao h3 {
     font-family: var(--fonte-titulo);
     font-size: 1.3rem;
     color: var(--cor-primaria);
