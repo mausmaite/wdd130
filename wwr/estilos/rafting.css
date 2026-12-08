@@ -409,11 +409,8 @@ h2 {
     border-radius: 4px;
 }
 
-.hero article p {
-    font-weight: 700;
-    margin: 0;
-    line-height: 1.4;
-    font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+.hero article h3 {
+    margin-top: 25px;
 }
 
 /* Bloco história */
