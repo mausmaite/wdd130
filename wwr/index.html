@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial | Apuã Adventures</title>
+    <meta name="description"
+      content="Apuã Adventures: aventuras de rafting com emoção, segurança e contato com a natureza">
+    <meta name="author" content="Maitê Maus">
+    <link rel="stylesheet" href="estilos/rafting.css">
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+</head>
+
+<body class="pagina-inicial">
+    <header> <!--Cabeçalho - igual em todas as páginas-->
+        <img src="imagens/logotipo.png" alt="Logotipo Apuã Adventures">
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+<!-- Imagem principal que ocupa toda a largura da página e inclui uma mensagem de cabeçalho posicionada sobre a imagem principal-->
+        <div class="inicio">
+            <img src="imagens/heroimage2.jpg" alt="Grupo de Rafting descendo as corredeiras">
+             <h1>Apuã Adventures</h1> <!--Texto sobreposto na imagem -->
+            <p>Crie memórias inesquecíveis...</p> <!--Texto sobreposto na imagem -->
+            <a href="contato.html">MARQUE SEU PASSEIO</a>
+        </div>
+
+<!--Chamada para ação com link para a página passeios.html que incentiva os visitantes a acessar a página de passeios-->
+        
+        <section class="chamada-passeios">
+            <h2>EXPERIÊNCIAS QUE OFERECEMOS:</h2>
+
+            <div class="galeria-passeios">
+
+                <img src="imagens/rafting1.jpeg"
+                    alt="Equipe durante passeio de rafting nas corredeiras">
+
+                <div class="card-passeio">
+                    <img src="imagens/rafting2.jpg"
+                        alt="Rafting nas corredeiras do Rio Paranhana">
+                    <h3>Rafting</h3>
+                    <p>Viva a emoção de descer corredeiras e desafiar as águas do rio.</p>
+                </div>
+
+                <div class="card-passeio">
+                    <img src="imagens/camping1.jpg"
+                        alt="Águas calmas cercadas por mata">
+                    <h3>Camping</h3>
+                    <p>Viva a experiência de dormir sob as estrelas e despertar cercado pela natureza.</p>
+                </div>
+
+                <div class="card-passeio">
+                    <img src="imagens/trilha1.jpg"
+                        alt="Trecho com pedras na Serra Gaúcha">
+                    <h3>Trilhas</h3>
+                    <p>Explore trilhas e encante-se com as belezas da Mata Atlântica.</p>
+                </div>
+            </div>
+            <a href="passeios.html">Conheça nossos passeios</a>
+        </section>
+
+<!--Formulário para se inscrever para uma newsletter, solicitando pelo menos um nome e um e-mail-->
+
+        <section class="newsletter">
+            <h2>Faça parte da nossa comunidade!</h2>
+            <p>Inscreva-se em nossa newsletter para receber novidades,
+                dicas de aventura e promoções especiais.</p>
+            <form>
+                <div class="campo-linha">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome"
+                        placeholder="Digite aqui" required>
+                </div>
+
+                <div class="campo-linha">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Digite aqui" required>
+                </div>
+
+                <button type="submit">Quero participar!</button>
+            </form>
+        </section>
+    </main>
+
+<!--Rodapé - igual em todas as páginas-->
+    <footer>
+        <p>© 2026 🚣 Apuã Adventures 🌿 Maitê Maus</p>
+        <nav class="redes-sociais" aria-label="Redes sociais">
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.png" alt="Ícone do Instagram">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin.png" alt="Ícone do LinkedIn">
+            </a>
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.png" alt="Ícone do Facebook">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

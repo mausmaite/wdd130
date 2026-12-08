@@ -21,12 +21,292 @@ body {
     text-align: center;
 }
 
+/* PÁGINA INICIAL */
+
+/* Cabeçalho transparente na Página Inicial */
+.pagina-inicial header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    background: linear-gradient(
+        to bottom,
+        rgba(13, 33, 61, 0.72) 0%,
+        rgba(13, 33, 61, 0.25) 95%,
+        rgba(13, 33, 61, 0) 100%
+    );
+    box-sizing: border-box;
+}
+
+/* Garante contraste e leitura nos links sobre a foto */
+.pagina-inicial header nav a {
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+/*Imagem principal que ocupa toda a largura da página e inclui uma mensagem de cabeçalho posicionada sobre a imagem principal */
+
+.inicio {
+    position: relative;
+    width: 100%;
+    height: 75vh;        
+    min-height: 520px;   
+    max-height: 760px;   
+    overflow: hidden;
+}
+
+.inicio > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    display: block;
+}
+
+.inicio h1 {
+    position: absolute;
+    top: 20%;
+    left: 0;
+    width: 100%;
+    color: var(--cor-secundaria);
+    font-size: 3.2rem;
+    text-shadow: 12px 12px 30px var(--cor-texto-escuro);
+}
+
+.inicio p {
+    position: absolute;
+    top: 27%;
+    left: 0;
+    width: 100%;
+    color: var(--cor-secundaria);
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-shadow: 3px 3px 8px var(--cor-texto-escuro);
+}
+
+.inicio a {
+    position: absolute;
+    top: 85%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 24px;
+    background-color: var(--cor-destaque2);
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.inicio a:hover {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+}
+
+/* Chamada para ação com link para a página passeios.html que incentiva os visitantes a acessar a página de passeios */
+
+.chamada-passeios {
+    background-color: var(--cor-destaque1);
+    color: var(--cor-secundaria);
+    padding: 2rem 1.5rem;
+    margin: 0;
+    text-align: center;
+}
+
+.chamada-passeios h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.galeria-passeios {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    grid-template-rows: repeat(3, auto);
+    gap: 0.3rem;
+    align-items: center;
+    max-width: 1200px;
+    margin: 1rem auto 0;
+}
+
+.galeria-passeios > img {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    border-radius: 6px;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Quadro laranja + h3 + p */
+
+.card-passeio {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: center;
+    column-gap: 0.85rem;
+    row-gap: 0.15rem;
+    text-align: left;
+    background-color: var(--cor-destaque2);
+    color: var(--cor-primaria);
+    padding: 0.65rem;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    position: relative;
+    z-index: 2;
+    margin-left: -60px;
+    transform: translateY(-12px);
+    margin-bottom: -20px;
+}
+
+.card-passeio img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 110px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.card-passeio h3 {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+    margin: 0;
+    font-size: 1.4rem;
+    color: var(--cor-primaria);
+}
+
+.card-passeio p {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+    margin: 0;
+    padding: 0;
+    font-size: 1.1rem;
+    line-height: 1.35;
+    color: var(--cor-primaria);
+    text-align: left;
+}
+
+.chamada-passeios > a {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 12px 24px;
+    background-color: var(--cor-destaque2);
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.chamada-passeios > a:hover {
+    background-color: var(--cor-secundaria);
+}
+
+/* Ajuste responsivo para telas menores */
+
+@media (max-width: 768px) {
+    .galeria-passeios {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-passeios > img {
+        grid-row: auto;
+        min-height: 250px;
+    }
+
+    .card-passeio {
+        margin-left: 0;
+        transform: none;
+    }
+}
+
+/* Formulário para se inscrever para uma newsletter, solicitando pelo menos um nome e um e-mail */
+
+.newsletter {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    padding: 2rem;
+    margin: 0;
+}
+
+.newsletter h2 {
+    margin-bottom: 0.75rem;
+    font-size: 1.6rem;
+}
+
+.newsletter p {
+    color: var(--cor-secundaria);
+    margin: 0 auto 1.5rem;
+    max-width: 550px;
+    line-height: 1.5;
+    max-width: 1200px;
+    font-size: 1.1rem;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.newsletter .campo-linha {
+    grid-template-columns: 100px 1fr;
+    text-align: left;
+}
+
+.newsletter label {
+    color: var(--cor-secundaria);
+}
+
+.newsletter input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.newsletter button {
+    padding: 12px;
+    background-color: var(--cor-destaque2);
+    color: var(--cor-primaria);
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: var(--cor-secundaria);
+}
+
+
+
+/* PÁGINA SOBRE NÓS */
+
+/* Cabeçalho*/
 header,
 main,
 footer {
-    width: 840px;
+    width: 100%;
     max-width: 100%;
     margin: 0 auto;
+}
+
+header,
+footer {
+    width: 100%;
 }
 
 header {
@@ -40,8 +320,9 @@ header {
     color: var(--cor-secundaria);
 }
 
+
 header img {
-    width: 150px;
+    width: 170px;
     height: auto;
     display: block;
 }
@@ -61,6 +342,8 @@ nav a {
     font-weight: 700;
     font-size: larger;
 }
+
+/* Foto apresentação*/
 
 h1 {
     font-family: var(--fonte-titulo);
@@ -132,6 +415,8 @@ article {
     height: auto;
 }
 
+/* Bloco história*/
+
 .historia {
     padding: 2rem 1rem;
     max-width: 840px;
@@ -163,6 +448,8 @@ article {
     margin: 1.5rem auto;
     border-radius: 8px;
 }
+
+/*Bloco aventuras*/
 
 .aventuras {
     background-color: var(--cor-destaque1);
@@ -198,45 +485,11 @@ article {
     line-height: 1.35;
 }
 
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem;
-    margin-top: 1.5rem;
-    border-top: 1px solid var(--cor-primaria);
-    background-color: var(--cor-primaria);
-    border-radius: 4px;
-    color: var(--cor-secundaria);
-}
 
-footer p {
-    margin: 0;
-    padding: 0;
-    color: var(--cor-secundaria);
-    font-family: var(--fonte-body);
-    font-size: 1.1rem;
-}
 
-.redes-sociais {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 0.75rem;
-}
+/* PAGINA PASSEIOS */
 
-.redes-sociais a {
-    text-decoration: none;
-    display: block;
-}
-
-.redes-sociais img {
-    width: 28px;
-    height: 28px;
-    display: block;
-}
-
-/* Página Fale Conosco */
+/*PÁGINA FALE CONOSCO*/
 
 .infos {
     margin: 10px;
@@ -377,7 +630,7 @@ footer p {
 /* Equipe */
 
 .equipe-container {
-    max-width: 960px;
+    max-width: 100%;
     margin: 24px auto 0;
     padding: 20px 28px 28px;
     background: var(--cor-destaque1);
@@ -393,8 +646,12 @@ footer p {
 
 .equipe-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 30px;
+}
+
+.equipe-grid > :first-child {
+  grid-column: 3;
 }
 
 .membro-equipe {
@@ -424,6 +681,46 @@ footer p {
     font-size: 1rem;
 }
 
+/* RODAPÉ */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-top: 1px solid var(--cor-primaria);
+    background-color: var(--cor-primaria);
+    border-radius: 4px;
+    color: var(--cor-secundaria);
+}
+
+footer p {
+    margin: 0;
+    padding: 0;
+    color: var(--cor-secundaria);
+    font-family: var(--fonte-body);
+    font-size: 1.1rem;
+}
+
+.redes-sociais {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.redes-sociais a {
+    text-decoration: none;
+    display: block;
+}
+
+.redes-sociais img {
+    width: 28px;
+    height: 28px;
+    display: block;
+}
+
+
 /* Telas menores */
 
 @media (max-width: 768px) {
@@ -432,4 +729,5 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
 
