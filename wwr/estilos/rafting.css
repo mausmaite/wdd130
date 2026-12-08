@@ -39,12 +39,11 @@ body {
     box-sizing: border-box;
 }
 
-/* Garante contraste e leitura nos links sobre a foto */
 .pagina-inicial header nav a {
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
 }
 
-/*Imagem principal que ocupa toda a largura da página e inclui uma mensagem de cabeçalho posicionada sobre a imagem principal */
+/*Imagem principal */
 
 .inicio {
     position: relative;
@@ -75,7 +74,7 @@ body {
 
 .inicio p {
     position: absolute;
-    top: 27%;
+    top: 30%;
     left: 0;
     width: 100%;
     color: var(--cor-secundaria);
@@ -104,7 +103,7 @@ body {
     color: var(--cor-primaria);
 }
 
-/* Chamada para ação com link para a página passeios.html que incentiva os visitantes a acessar a página de passeios */
+/* Chamada para ação com link para a página passeios.html */
 
 .chamada-passeios {
     background-color: var(--cor-destaque1);
@@ -228,7 +227,7 @@ body {
     }
 }
 
-/* Formulário para se inscrever para uma newsletter, solicitando pelo menos um nome e um e-mail */
+/* Formulário */
 
 .newsletter {
     background-color: var(--cor-primaria);
@@ -292,21 +291,16 @@ body {
 }
 
 
-
 /* PÁGINA SOBRE NÓS */
 
-/* Cabeçalho*/
+/* Cabeçalho */
 header,
 main,
 footer {
     width: 100%;
     max-width: 100%;
     margin: 0 auto;
-}
-
-header,
-footer {
-    width: 100%;
+    box-sizing: border-box;
 }
 
 header {
@@ -319,7 +313,6 @@ header {
     background-color: var(--cor-primaria);
     color: var(--cor-secundaria);
 }
-
 
 header img {
     width: 170px;
@@ -334,6 +327,8 @@ nav ul {
     align-items: center;
     flex-wrap: wrap;
     gap: 2rem;
+    margin: 0;
+    padding: 0;
 }
 
 nav a {
@@ -343,8 +338,7 @@ nav a {
     font-size: larger;
 }
 
-/* Foto apresentação*/
-
+/* Títulos */
 h1 {
     font-family: var(--fonte-titulo);
     color: var(--cor-primaria);
@@ -357,40 +351,52 @@ h2 {
     text-align: center;
 }
 
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
-}
-
+/* Foto apresentação (Hero) */
 .hero {
     position: relative;
+    width: 100%;
+    height: 75vh;
+    min-height: 520px;
+    max-height: 760px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.hero > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    display: block;
 }
 
 .hero h1 {
     position: absolute;
-    top: 20px;
+    top: 22%;
+    left: 0;
     width: 100%;
-    padding: 16px;
-    text-align: center;
-    opacity: 0.85;
-    background-color: var(--cor-destaque1);
+    margin: 0;
+    padding: 0 1rem;
+    box-sizing: border-box;
     color: var(--cor-secundaria);
+    font-size: 3.2rem;
+    text-shadow: 4px 4px 16px rgba(0, 0, 0, 0.75);
+    z-index: 15; /* Fica acima do degradê transparente do header */
 }
 
 .hero article {
     position: absolute;
-    bottom: 0;
+    bottom: 1.25rem;
     left: 50%;
     transform: translateX(-50%);
-    width: 90%;
-    max-width: 700px;
-    padding: 16px;
+    width: calc(100% - 2rem);
+    max-width: 960px;
+    padding: 16px 20px;
     background-color: var(--cor-destaque2);
     color: var(--cor-primaria);
     border-radius: 8px;
-    opacity: 0.95;
+    box-sizing: border-box;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
 }
 
 .hero article img {
@@ -398,31 +404,26 @@ article {
     width: 100%;
     height: auto;
     float: right;
-    margin-left: 15px;
+    margin: 0 0 8px 16px;
     border-radius: 4px;
 }
 
 .hero article p {
     font-weight: 700;
     margin: 0;
-    line-height: 1.35;
+    line-height: 1.4;
     font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
 }
 
-.hero img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-/* Bloco história*/
-
+/* Bloco história */
 .historia {
-    padding: 2rem 1rem;
-    max-width: 840px;
+    width: 100%;
+    max-width: 100%;
+    padding: 2.5rem 1.5rem;
     margin: 0 auto;
     background-color: var(--cor-primaria);
     color: var(--cor-secundaria);
+    box-sizing: border-box;
 }
 
 .historia-container {
@@ -430,12 +431,16 @@ article {
     grid-template-columns: 1fr auto 1fr;
     gap: 2rem;
     align-items: start;
+    max-width: 960px;
+    margin: 1.5rem auto 0;
 }
 
 .coluna-texto-1 p,
 .coluna-texto-2 p {
     text-align: justify;
-    margin-bottom: 1rem;
+    margin: 0 0 1rem 0;
+    line-height: 1.5;
+    max-width: 500px;
 }
 
 .imagem-historia img {
@@ -445,24 +450,26 @@ article {
     border: 1px solid var(--cor-texto-escuro);
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
     display: block;
-    margin: 1.5rem auto;
+    margin: 0 auto;
     border-radius: 8px;
 }
 
-/*Bloco aventuras*/
-
+/* Bloco aventuras */
 .aventuras {
     background-color: var(--cor-destaque1);
-    padding: 1rem 0.5rem 0.5rem;
-    max-width: 840px;
+    padding: 2rem 1.5rem;
+    width: 100%;
+    max-width: 100%;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .galeria-aventuras {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     gap: 0.75rem;
-    margin-top: 1rem;
+    max-width: 960px;
+    margin: 1rem auto 0;
     align-items: start;
 }
 
@@ -485,6 +492,33 @@ article {
     line-height: 1.35;
 }
 
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+        top: 14%;
+    }
+
+    .historia-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .galeria-aventuras {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
 
 
 /* PAGINA PASSEIOS */
@@ -630,7 +664,7 @@ article {
 /* Equipe */
 
 .equipe-container {
-    max-width: 100%;
+    max-width: 960px;
     margin: 24px auto 0;
     padding: 20px 28px 28px;
     background: var(--cor-destaque1);
