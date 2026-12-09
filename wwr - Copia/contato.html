@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale Conosco | Apuã Adventures</title>
+    <meta name="description"
+      content="Entre em contato para dúvidas, reservas e informações sobre nossas experiências">
+    <meta name="author" content="Maitê Maus">
+    <link rel="stylesheet" href="estilos/rafting.css">
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+</head>
+
+<body>
+    <header>
+        <img src="imagens/logotipo.png" alt="Logotipo Apuã Adventures">
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="infos">
+            <h1>Apuã Adventures</h1>
+            <p>Estrada do Barro Preto, nº 15550</p>
+            <p>Três Coroas - Rio Grande do Sul, CEP 95660-000</p>
+            <p>+55 54 99999-9999</p>
+            <p>info@apuaadventures.com</p>
+        </div>
+
+       <div class="contato-container">
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13900.455637726978!2d-50.77359185671695!3d-29.42546699724661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9519244000fb14e5%3A0xd1350e3d21d56df8!2sRaft%20Adventure%20Park!5e0!3m2!1spt-BR!2sbr!4v1796394601851!5m2!1spt-BR!2sbr" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <div class="formulario">
+                <form>
+                    <div class="campo-linha">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite aqui" required>
+                    </div>
+
+                    <div class="campo-linha">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="Digite aqui" required>
+                    </div>
+
+                    <div class="campo-linha campo-linha-topo">
+                        <span class="rotulo-campo">Propósito da<br>Mensagem</span>
+
+                        <fieldset class="grupo-proposito">
+                            <legend class="sr-only">Propósito da Mensagem</legend>
+
+                            <div class="opcoes-proposito">
+                                <label for="duvida-geral">
+                                    <input type="radio" id="duvida-geral" name="proposito" value="duvida-geral">
+                                    Dúvida Geral
+                                </label>
+
+                                <label for="pergunta-reserva">
+                                    <input type="radio" id="pergunta-reserva" name="proposito" value="pergunta-reserva">
+                                    Pergunta sobre Reserva
+                                </label>
+
+                                <label for="sugestao">
+                                    <input type="radio" id="sugestao" name="proposito" value="sugestao">
+                                    Sugestão
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <div class="campo-bloco">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite aqui" required></textarea>
+                    </div>
+
+                    <label for="newsletter" class="campo-checkbox">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+                        Por favor, me inscreva na newsletter mensal.
+                    </label>
+
+                    <button type="submit">Entrar em contato!</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="equipe-container">
+            <h2>Estamos prontos para guiar sua aventura!</h2>
+
+            <div class="equipe-grid">
+                <article class="membro-equipe">
+                    <img src="imagens/mateus.jpeg" alt="Mateus Maus">
+                    <h3>Mateus Maus</h3>
+                    <p>Guia Chefe de Rafting</p>
+                </article>
+
+                <article class="membro-equipe">
+                    <img src="imagens/rodrigo.jpeg" alt="Rodrigo Machado">
+                    <h3>Rodrigo Machado</h3>
+                    <p>Coordenador de Segurança</p>
+                </article>
+
+                <article class="membro-equipe">
+                    <img src="imagens/juliana.jpeg" alt="Juliana Schmidt">
+                    <h3>Juliana Schmidt</h3>
+                    <p>Atendimento ao Visitante</p>
+                </article>
+            </div>
+        </div>
+
+      
+    </main>
+
+    <footer>
+        <p>© 2026 🚣 Apuã Adventures 🌿 Maitê Maus</p>
+        <nav class="redes-sociais" aria-label="Redes sociais">
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.png" alt="Ícone do Instagram">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin.png" alt="Ícone do LinkedIn">
+            </a>
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.png" alt="Ícone do Facebook">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
