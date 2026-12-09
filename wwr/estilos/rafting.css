@@ -24,6 +24,7 @@ body {
 /* PÁGINA INICIAL */
 
 /* Cabeçalho transparente na Página Inicial */
+
 .pagina-inicial header {
     position: absolute;
     top: 0;
@@ -33,7 +34,7 @@ body {
     background: linear-gradient(
         to bottom,
         rgba(13, 33, 61, 0.72) 0%,
-        rgba(13, 33, 61, 0.25) 95%,
+        rgba(13, 33, 61, 0.25) 85%,
         rgba(13, 33, 61, 0) 100%
     );
     box-sizing: border-box;
@@ -96,6 +97,8 @@ body {
     font-weight: bold;
     border-radius: 5px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+
 }
 
 .inicio a:hover {
@@ -204,28 +207,12 @@ body {
     border-radius: 5px;
     font-size: 1.2rem;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+
 }
 
 .chamada-passeios > a:hover {
     background-color: var(--cor-secundaria);
-}
-
-/* Ajuste responsivo para telas menores */
-
-@media (max-width: 768px) {
-    .galeria-passeios {
-        grid-template-columns: 1fr;
-    }
-
-    .galeria-passeios > img {
-        grid-row: auto;
-        min-height: 250px;
-    }
-
-    .card-passeio {
-        margin-left: 0;
-        transform: none;
-    }
 }
 
 /* Formulário */
@@ -285,6 +272,8 @@ body {
     font-weight: bold;
     font-size: 1.2rem;
     cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+
 }
 
 .newsletter button:hover {
@@ -295,6 +284,7 @@ body {
 /* PÁGINA SOBRE NÓS */
 
 /* Cabeçalho */
+
 header,
 main,
 footer {
@@ -340,6 +330,7 @@ nav a {
 }
 
 /* Títulos */
+
 h1 {
     font-family: var(--fonte-titulo);
     color: var(--cor-primaria);
@@ -353,6 +344,7 @@ h2 {
 }
 
 /* Foto apresentação (Hero) */
+
 .hero {
     position: relative;
     width: 100%;
@@ -415,6 +407,7 @@ h2 {
 }
 
 /* Bloco história */
+
 .historia {
     width: 100%;
     max-width: 100%;
@@ -454,6 +447,7 @@ h2 {
 }
 
 /* Bloco aventuras */
+
 .aventuras {
     background-color: var(--cor-destaque1);
     padding: 2rem 1.5rem;
@@ -491,35 +485,6 @@ h2 {
     line-height: 1.35;
 }
 
-/* Ajustes responsivos */
-@media (max-width: 768px) {
-    header {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        text-align: center;
-    }
-
-    nav ul {
-        justify-content: center;
-        gap: 1rem;
-    }
-
-    .hero h1 {
-        font-size: 2.2rem;
-        top: 14%;
-    }
-
-    .historia-container {
-        grid-template-columns: 1fr;
-        gap: 1rem;
-    }
-
-    .galeria-aventuras {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-
 /* PAGINA PASSEIOS */
 
 /* Topo da tela */
@@ -554,6 +519,8 @@ h2 {
     font-weight: bold;
     border-radius: 5px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+
 }
 
 .passeios a:hover {
@@ -569,8 +536,6 @@ h2 {
     color: var(--cor-secundaria);
     font-size: 1.8rem;
 }
-
-
 
 .descricao-lista {
     display: grid;
@@ -591,8 +556,7 @@ h2 {
     z-index: 1;
 }
 
-/* Quadro laranja*/
-
+/* Quadro laranja:*/
 
 .texto-descricao {
     display: flex;
@@ -629,8 +593,257 @@ h2 {
     font-size: 1.1rem;
 }
 
+/* Tipos de Rafting: */
 
+.tipos-rafting,
+.comparativo-passeios {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    box-sizing: border-box;
+}
 
+.tipos-rafting h2,
+.comparativo-passeios h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 1.5rem;
+}
+
+/* Roteiros */
+.grade-roteiros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.card-roteiro {
+    background-color: #f8f5f0;
+    color: var(--cor-texto-escuro, #1b263b);
+    border: 1px solid #dcd6cc;
+    border-radius: 10px;
+    padding: 1.25rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-roteiro img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.card-roteiro h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-primaria);
+    text-align: center;
+    font-size: 1.25rem;
+    margin: 0 0 0.75rem 0;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--cor-destaque2);
+}
+
+/* Roteiros de rafting */
+
+.tipos-rafting {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    padding: 2rem 1.5rem 2.5rem;
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.tipos-rafting h2 {
+    color: var(--cor-secundaria);
+    max-width: 1100px;
+    margin: 0 auto 1.5rem;
+    padding: 10px;
+}
+
+.grade-roteiros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+.card-roteiro {
+    background-color: #f8f5f0;
+    color: var(--cor-texto-escuro, #1b263b);
+    border-radius: 10px;
+    padding: 1.25rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card-roteiro img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.card-roteiro h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-primaria);
+    text-align: center;
+    font-size: 1.25rem;
+    margin: 0 0 0.75rem 0;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid var(--cor-destaque2);
+}
+
+/* Etiqueta de nível */
+
+.nivel {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.nivel-iniciante {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.nivel-intermediario {
+    background-color: #ffe5c2;
+    color: #8a4500;
+}
+
+.nivel-avancado {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.resumo-roteiro {
+    text-align: center;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    margin: 0 0 1rem 0;
+    padding: 0;
+}
+
+.card-roteiro ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+.card-roteiro li {
+    margin-bottom: 0.35rem;
+}
+
+/* Tabela comparativa e botão final no fundo colorido */
+
+.comparativo-passeios {
+    background-color: var(--cor-destaque1);
+    color: var(--cor-secundaria);
+    padding: 2rem 1.5rem 2.5rem;
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.comparativo-passeios h2 {
+    color: var(--cor-secundaria);
+    max-width: 1200px;
+    margin: 0 auto 1.5rem;
+}
+
+.tabela-responsiva {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+.comparativo-passeios table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.comparativo-passeios th {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    font-weight: 700;
+    padding: 0.9rem 1rem;
+    text-align: center;
+}
+
+.comparativo-passeios td {
+    padding: 0.85rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+    color: var(--cor-texto-escuro, #1b263b);
+    font-size: 0.92rem;
+}
+
+.comparativo-passeios tbody tr:nth-child(even) {
+    background-color: #f4f6f9;
+}
+
+.comparativo-passeios tbody tr:hover {
+    background-color: #fff4e5;
+}
+
+/* Botão de reserva na página de passeios */
+
+.cta-reserva {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.botao-reserva {
+    display: block;
+    width: 100%;
+    padding: 1rem 1.5rem;
+    background-color: var(--cor-destaque2);
+    color: var(--cor-primaria);
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.3rem;
+    box-sizing: border-box;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.botao-reserva:hover {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+}
 
 /*PÁGINA FALE CONOSCO*/
 
@@ -762,6 +975,7 @@ h2 {
     font-size: 1.1rem;
     font-weight: bold;
     cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .formulario button:hover {
@@ -871,6 +1085,51 @@ footer p {
     .equipe-grid {
         grid-template-columns: 1fr;
     }
+
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+        top: 14%;
+    }
+
+    .historia-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .galeria-aventuras {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeria-passeios {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-passeios > img {
+        grid-row: auto;
+        min-height: 250px;
+    }
+
+    .card-passeio {
+        margin-left: 0;
+        transform: none;
+    }
+
+    .grade-roteiros {
+        grid-template-columns: 1fr;
+    }
 }
+
+
 
 
